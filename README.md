@@ -14,7 +14,7 @@ Then visit [http://localhost:8080](http://localhost:8080).
 
 ## Contents
 
-- `index.html` — landing page (hero, priorities, about, community photos, video, contact)
+- `index.html` — landing page (hero, priorities, about, promise, community photos, video, contact)
 - `styles.css` — layout and branding (navy / red / cream, informed by `assets/style.webp`)
 - `main.js` — mobile navigation
 - `assets/` — copy, photos, and embedded campaign video
