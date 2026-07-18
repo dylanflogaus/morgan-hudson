@@ -9,6 +9,7 @@ This file is the project's committed home for project-intrinsic agent knowledge:
 - Static single-page site: open `index.html` or `python3 -m http.server` (see `README.md`).
 - Authoritative candidate copy: `assets/copy.md`. Visual style reference only: `assets/style.webp` (not a page photo).
 - Embedded video: `assets/videos/sunshine-protection-act.mp4`.
+- Cloudflare Workers static assets: `wrangler.jsonc` (`assets.directory` = `.`). Deploy: `npx wrangler deploy`.
 
 ## Maintaining this file
 
