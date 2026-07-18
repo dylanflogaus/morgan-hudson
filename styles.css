@@ -114,9 +114,19 @@ a {
   align-items: center;
 }
 
-.nav-menu::details-content {
-  content-visibility: visible;
-  display: contents;
+@supports selector(::details-content) {
+  .nav-menu::details-content {
+    content-visibility: visible;
+    display: contents;
+  }
+}
+
+@supports not selector(::details-content) {
+  @media (min-width: 761px) {
+    .nav-menu:not([open]) > .nav-toggle {
+      display: flex;
+    }
+  }
 }
 
 .nav-toggle {
@@ -720,13 +730,15 @@ h2 {
     display: block;
   }
 
-  .nav-menu:not([open])::details-content {
-    content-visibility: hidden;
-  }
+  @supports selector(::details-content) {
+    .nav-menu:not([open])::details-content {
+      content-visibility: hidden;
+    }
 
-  .nav-menu[open]::details-content {
-    content-visibility: visible;
-    display: block;
+    .nav-menu[open]::details-content {
+      content-visibility: visible;
+      display: block;
+    }
   }
 
   .nav-toggle {
