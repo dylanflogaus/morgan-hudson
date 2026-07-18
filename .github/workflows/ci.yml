@@ -3,7 +3,6 @@ name: CI
 on:
   push:
     branches:
-      - fm/morgan-first-draft-morgan-hudson-campaign-websi-9e
       - main
       - master
   pull_request:
