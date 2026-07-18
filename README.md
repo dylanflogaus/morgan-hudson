@@ -16,7 +16,7 @@ Then visit [http://localhost:8080](http://localhost:8080).
 
 - `index.html` — landing page (hero, priorities, about, promise, community photos, video, contact)
 - `styles.css` — layout and branding (navy / red / cream, informed by `assets/style.webp`)
-- `main.js` — closes the CSS `<details>` nav on link click and Escape
+- `main.js` — keeps the CSS `<details>` nav open on desktop; closes it on mobile link click and Escape
 - `assets/` — copy, photos, and embedded campaign video
 
 Copy and bio are sourced from `assets/copy.md`. Contact: Hudsonfor33rd@gmail.com.
