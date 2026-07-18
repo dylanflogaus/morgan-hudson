@@ -110,6 +110,12 @@ a {
 }
 
 .nav-menu {
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu::details-content {
+  content-visibility: visible;
   display: contents;
 }
 
@@ -711,6 +717,15 @@ h2 {
 
 @media (max-width: 760px) {
   .nav-menu {
+    display: block;
+  }
+
+  .nav-menu:not([open])::details-content {
+    content-visibility: hidden;
+  }
+
+  .nav-menu[open]::details-content {
+    content-visibility: visible;
     display: block;
   }
 
